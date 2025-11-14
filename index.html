@@ -1,0 +1,49 @@
+<html>
+
+<head>
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quinta Serie - Práctico 8 · Ejercicio 08</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🏷️ Ejercicio 08: Imprimir números del 1 al 10</h2>
+
+    <div class="instrucciones">
+      <h3>📋 Instrucciones</h3>
+      <p>Al hacer clic en el botón, se mostrará una lista con los números del <b>1 al 10</b> generados con un bucle <code>for</code>.</p>
+    </div>
+
+
+    <ul id="listaNumeros" class="lista"></ul>
+
+    <button id="btnEjecutar" class="btn" type="button">¡Generar lista!</button>
+
+    <footer>Curso de JavaScript · Enseñanza Media | Ejercicio 08</footer>
+  </div>
+
+ 
+  <script>
+    function generarLista() {
+      let lista = document.getElementById('listaNumeros');
+      lista.innerHTML = ""; 
+
+ 
+      for (let i = 1; i <= 10; i++) {
+        let item = document.createElement('li');
+        item.innerText = "Número " + i;
+        lista.appendChild(item);
+        console.log("generarLista(): i = " + i);
+      }
+    }
+
+
+    let btnEjecutar = document.getElementById('btnEjecutar');
+    btnEjecutar.onclick = generarLista;
+
+    console.log('Script cargado: botón #btnEjecutar enlazado a generarLista; listo para ejecutar.');
+  </script>
+</body>
+</html>
